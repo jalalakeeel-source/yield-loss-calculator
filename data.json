@@ -1,0 +1,83 @@
+{
+  "periods": [
+    {
+      "id": "mpyaqdck95ee",
+      "label": "03 Jun 2026 – 16 Jun 2026",
+      "products": [
+        {
+          "costPrice": 0,
+          "category": "",
+          "wasteReason": "",
+          "name": "Espresso Beans",
+          "bought": 1000,
+          "portionSize": 7,
+          "sold": 120,
+          "price": 2.8
+        },
+        {
+          "costPrice": 0,
+          "category": "",
+          "wasteReason": "",
+          "name": "Almond Milk",
+          "bought": 0,
+          "portionSize": 0,
+          "sold": 0,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "mpyaqqtust02",
+      "label": "17 Jun 2026 – 30 Jun 2026",
+      "products": [
+        {
+          "costPrice": 0,
+          "category": "",
+          "wasteReason": "",
+          "name": "Espresso Beans",
+          "bought": 0,
+          "portionSize": 7,
+          "sold": 0,
+          "price": 2.8
+        },
+        {
+          "costPrice": 0,
+          "category": "",
+          "wasteReason": "",
+          "name": "Almond Milk",
+          "bought": 0,
+          "portionSize": 0,
+          "sold": 0,
+          "price": 0
+        }
+      ]
+    },
+    {
+      "id": "mpyauql3d16o",
+      "label": "03 Jun 2026",
+      "products": [
+        {
+          "costPrice": 0,
+          "category": "",
+          "wasteReason": "",
+          "name": "Espresso Beans",
+          "bought": 0,
+          "portionSize": 7,
+          "sold": 0,
+          "price": 2.8
+        },
+        {
+          "costPrice": 0,
+          "category": "",
+          "wasteReason": "",
+          "name": "Almond Milk",
+          "bought": 0,
+          "portionSize": 0,
+          "sold": 0,
+          "price": 0
+        }
+      ]
+    }
+  ],
+  "activePeriodId": "mpyauql3d16o"
+}

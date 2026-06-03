@@ -1,0 +1,12 @@
+{
+  "name": "cafe-yield-calculator",
+  "version": "1.0.0",
+  "description": "Café Yield Loss Calculator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
